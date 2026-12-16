@@ -3,7 +3,7 @@ import { motion } from 'framer-motion'
 const EASE = [0.16, 1, 0.3, 1]
 
 /**
- * "NEW DESIGN ERA" — rendered as SVG text with \`textLength\` so it
+ * "NEW DESIGN ERA" — rendered as SVG text with `textLength` so it
  * stretches edge-to-edge at ANY viewport width (100 % of the stage).
  */
 export default function Headline() {
