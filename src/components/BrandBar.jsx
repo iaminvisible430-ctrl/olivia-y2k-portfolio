@@ -47,11 +47,11 @@ export default function BrandBar() {
             show: { opacity: 1, y: 0, transition: { duration: 0.75, ease: EASE } },
           }}
           whileHover={{ scale: 1.12, opacity: 1, transition: { duration: 0.22 } }}
-          className={\`
+          className={`
             inline-block cursor-default select-none whitespace-nowrap
             text-white/70 transition-colors duration-300 hover:text-white
-            \${brand.className}
-          \`}
+            ${brand.className}
+          `}
         >
           {brand.name}
         </motion.span>
